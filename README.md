@@ -98,20 +98,8 @@ The dataset also includes additional statistics such as critical cases and popul
 - Calculated correlations between selected numerical variables.
 - Used a heatmap to visualize the correlation matrix.
 
-flowchart TD
-    A([Start]) --> B[Load COVID-19 Dataset]
-    B --> C[Data Inspection]
-    C --> D[Data Cleaning and Preprocessing]
-    D --> E[Exploratory Data Analysis]
-    E --> F[Country-wise Analysis]
-    F --> G[Statistical and Correlation Analysis]
-    G --> H[Data Visualization]
-    H --> I[Insights and Interpretation]
-    I --> J([End])
+<img width="516" height="1872" alt="image" src="https://github.com/user-attachments/assets/be43212d-c454-499e-9092-5ad327a7da2a" />
 
-    style A fill:#d4edda,stroke:#28a745,color:#000
-    style J fill:#d4edda,stroke:#28a745,color:#000
-    
 ## Key Analysis and Visualizations
 
 The project includes the following analyses:
