@@ -98,7 +98,7 @@ The dataset also includes additional statistics such as critical cases and popul
 - Calculated correlations between selected numerical variables.
 - Used a heatmap to visualize the correlation matrix.
 
-<img width="516" height="1872" alt="image" src="https://github.com/user-attachments/assets/be43212d-c454-499e-9092-5ad327a7da2a" />
+<img width="516" height="872" alt="image" src="https://github.com/user-attachments/assets/be43212d-c454-499e-9092-5ad327a7da2a" />
 
 ## Key Analysis and Visualizations
 
