@@ -1,20 +1,6 @@
 
 # COVID-19 Global Data Analysis and Visualization
 
-<p align="center">
-  <strong>Exploratory Data Analysis of Global COVID-19 Statistics Using Python</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
-</p>
-
----
-
 ## Project Overview
 
 The COVID-19 pandemic generated a significant amount of data worldwide. Analyzing this data helps understand the distribution of cases, compare the impact across countries, and identify patterns in the available statistics.
